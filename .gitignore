@@ -1,0 +1,15 @@
+# Local Cuebook exports, resumable state, and backups
+Exports/
+.cuebook/
+.backup_originals/
+
+# Google OAuth client secrets and credential JSONs
+client_secret*.json
+*.json
+
+# Python cache and OS metadata
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
